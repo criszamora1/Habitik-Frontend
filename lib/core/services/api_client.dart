@@ -30,7 +30,7 @@ class ApiClient {
   }
 
   static String productionBaseUrl =
-      'https://backendhabitik-production-dd43.up.railway.app';
+      'https://habitik-backend-production.up.railway.app';
 
   /// URL activa del backend (prioriza API_BASE_URL si fue inyectada por flag)
   static String baseUrl = configuredBaseUrl.isNotEmpty
